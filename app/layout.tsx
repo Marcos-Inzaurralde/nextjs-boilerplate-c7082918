@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { Space_Grotesk } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { SpeedInsights } from '@vercel/speed-insights/next'
 import './globals.css'
 
 const geist = Geist({ subsets: ["latin"], variable: '--font-geist' });
@@ -41,6 +42,7 @@ export default function RootLayout({
       <body className="font-sans antialiased bg-gray-950 text-white">
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )
