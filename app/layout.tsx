@@ -6,7 +6,7 @@ import './globals.css'
 
 const geist = Geist({ subsets: ["latin"], variable: '--font-geist' });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: '--font-geist-mono' });
-const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: '--font-space-grotesk', weight: ['700', '800'] });
+const spaceGrotesk = Space_Grotesk({ subsets: ["latin"], variable: '--font-space-grotesk', weight: ['600', '700'] });
 
 export const metadata: Metadata = {
   title: 'DILAURO - El Software Que Redefine Todo',
