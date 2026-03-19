@@ -1,9 +1,19 @@
-import Component from '@/component'
+import Header from '@/components/Header';
+import Hero from '@/components/Hero';
+import Partners from '@/components/Partners';
+import Features from '@/components/Features';
+import Footer from '@/components/Footer';
 
 export default function Page() {
   return (
-    <main className="flex min-h-svh items-center justify-center">
-      <Component />
-    </main>
-  )
+    <>
+      <Header />
+      <main className="w-full">
+        <Hero />
+        <Partners />
+        <Features />
+      </main>
+      <Footer />
+    </>
+  );
 }
